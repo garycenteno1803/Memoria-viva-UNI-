@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2c3e50" />
+  <title>Línea del tiempo - Memoria Viva</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Memoria Viva</h1>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="biografia.html">Biografía</a></li>
+        <li><a href="legado.html">Legado</a></li>
+        <li><a href="timeline.html" class="active">Línea del tiempo</a></li>
+
+        <li><a href="trivia.html">Trivia</a></li>
+        <li><a href="alfabetizacion.html">Cruzada de alfabetización</a></li>
+      </ul>
+    </nav>
+    <button id="nav-toggle" class="nav-toggle" aria-label="Mostrar menú" title="Mostrar menú">☰</button>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
+  </header>
+
+  <main class="center" aria-label="Línea del tiempo de Carlos Fonseca Amador">
+    <article class="content-page">
+      <h2>Línea del tiempo</h2>
+      <div class="timeline-iterator">
+        <button id="prev-btn" class="iterator-btn" aria-label="Anterior">◀</button>
+        <figure class="timeline-image-slot has-image">
+          <img id="timeline-current" class="timeline-preview-image" src="assets/img/linea de tiempo 1.jpeg" alt="Evento de línea del tiempo" loading="lazy" />
+          <figcaption id="timeline-caption" class="timeline-caption">Evento 1</figcaption>
+        </figure>
+        <button id="next-btn" class="iterator-btn" aria-label="Siguiente">▶</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Memoria Viva</p>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

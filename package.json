@@ -1,0 +1,17 @@
+{
+  "name": "proyecto-innovador",
+  "version": "1.0.0",
+  "description": "Sitio estático educativo sobre Carlos Fonseca Amador",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server ./ -c-1",
+    "dev": "live-server --open=./index.html"
+  },
+  "keywords": ["educacion","nicaragua","historia","proyecto"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.0.0",
+    "live-server": "^1.2.2"
+  }
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trivia Game - Carlos Fonseca</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/trivia.css">
+</head>
+<body>
+
+<div class="game-container fade">
+    <h1>🎮 TRIVIA </h1>
+
+    <div class="top-bar">
+        <div>Puntaje: <span id="score">0</span></div>
+        <div class="timer">⏳ <span id="time">15</span>s</div>
+    </div>
+
+    <div class="life-bar">
+        <div class="life" id="life"></div>
+    </div>
+
+    <div class="question"></div>
+    <div class="answers"></div>
+    <div class="explanation"></div>
+    <button class="next-btn" style="display:none;">Siguiente</button>
+</div>
+
+<script src="assets/js/trivia.js"></script>
+
+</body>
+</html>
